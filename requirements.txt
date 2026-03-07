@@ -1,0 +1,6 @@
+# ransomware/ransomware.py
+cryptography>=42.0.0
+
+# ransomware/tk.py
+opencv-python>=4.8.0
+Pillow>=10.0.0
